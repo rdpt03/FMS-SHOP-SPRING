@@ -26,6 +26,12 @@ public class ArticlesView {
         SafeInputReader.waitForEnter("Press Enter to continue...");
     }
 
+    public void printOneArticle(){
+        articlesController.getOneArticle();
+        //wait
+        SafeInputReader.waitForEnter("Press Enter to continue...");
+    }
+
 
 
     /**
