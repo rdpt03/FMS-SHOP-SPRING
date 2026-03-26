@@ -77,11 +77,7 @@ public class TabView {
                 case "exit" -> paging = false;
                 case "prev" ->pageNb--;
                 case "next" ->pageNb++;
-                case "page" -> {
-                    System.out.print("to be implemented");
-                    System.out.print("to be implemented AGAN");
-                }
-
+                case "page" -> pageNb = SafeInputReader.askInt("Please insert the page quantity [from 1 to "+totalArticles+"] : ", 1, totalArticles);
                 default -> System.out.println("Command not found");
             }
         }
