@@ -7,6 +7,7 @@ import fr.fms.SpringShopJpa.entities.Article;
 import fr.fms.SpringShopJpa.helper.Helper;
 import fr.fms.SpringShopJpa.helper.SafeInputReader;
 
+import java.util.ArrayList;
 import java.util.List;
 
 public class ArticlesView {
