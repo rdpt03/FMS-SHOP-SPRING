@@ -23,4 +23,12 @@ public class Helper{
     public static boolean checkYes(String y){
         return getYesOptions().contains(y);
     }
+
+
+    //truncate string
+    public static String truncate(String text, int maxWidth) {
+        if (text == null) return "";
+        if (text.length() <= maxWidth) return text;
+        return text.substring(0, maxWidth - 3) + "...";
+    }
 }
