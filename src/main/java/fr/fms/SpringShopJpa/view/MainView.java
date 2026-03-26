@@ -69,7 +69,7 @@ public class MainView {
                 case 2 -> tabView.showPageableArticles();
 
                 case 3 -> articlesController.createArticle();
-                case 4 -> articlesController.showOneArticle();
+                case 4 -> articlesView.printOneArticle();
                 case 5 -> articlesController.deleteArticle();
                 case 6 -> articlesController.updateArticleData();
 
