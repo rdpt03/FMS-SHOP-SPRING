@@ -53,12 +53,11 @@ public class TabView {
             System.out.println("PAGE  : select a page quantity [5 by default]");
 
             //--print article list--
-            System.out.println(Helper.bar);
             System.out.println();
+            System.out.println(Helper.bar+Helper.bar);
             List<Article> articleList = articlesController.getArticles(pageNb,quantityPerPage).getContent();
             ArticlesView.printArticlesTable(articleList);
-            System.out.println();
-            System.out.println(Helper.bar);
+            System.out.println(Helper.bar+Helper.bar);
 
             //----print page counter----
             System.out.print("PREV [ ");
