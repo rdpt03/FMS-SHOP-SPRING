@@ -101,6 +101,7 @@ public class SafeInputReader {
     public static void waitForEnter(String prompt) {
         System.out.print(prompt);
         SC.nextLine();
+        cleanScreen();
     }
 
     public static void cleanScreen(){
