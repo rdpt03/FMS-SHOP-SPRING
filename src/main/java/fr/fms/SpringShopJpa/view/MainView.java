@@ -39,23 +39,23 @@ public class MainView {
         //loop
         while(running){
             Helper.printLines(
-                bar,
+                Helper.bar,
                     "1: Afficher tous les articles sans pagination",
                     "2: Afficher tous les articles avec pagination",
-                    separator,
+                    Helper.separator,
                     "3: Ajouter un article",
                     "4: Afficher un article",
                     "5: Supprimer un article",
                     "6: Modifier un article",
-                    separator,
+                    Helper.separator,
                     "7: Ajouter une categorie",
                     "8: Afficher une categorie",
                     "9: Supprimer une categorie",
                     "10: Mettre à jour une categorie",
                     "11: Afficher tous les articles d'une categorie",
-                    separator,
+                    Helper.separator,
                     "12: Sortir du programme",
-                    bar
+                    Helper.bar
                     );
 
 
