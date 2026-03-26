@@ -8,6 +8,8 @@ public class Helper{
     public static final String bar = "---------------------------------------";
     public static final String separator = "****************";
 
+
+    //min id possible
     public static final long MIN_ID = 1;
     public static void printLines(String... args){
         for(String arg : args){
