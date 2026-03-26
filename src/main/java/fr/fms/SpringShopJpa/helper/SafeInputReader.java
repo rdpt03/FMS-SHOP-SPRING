@@ -48,6 +48,7 @@ public class SafeInputReader {
         }
     }
 
+
     /** Reads an integer with min and max validation */
     public static int askInt(String prompt, int min, int max) {
         while (true) {
