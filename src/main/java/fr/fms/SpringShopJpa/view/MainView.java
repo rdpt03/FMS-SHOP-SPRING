@@ -17,9 +17,6 @@ public class MainView {
     private final ArticlesView articlesView;
     private final TabView tabView;
 
-    private static final String bar = "---------------------------------------";
-    private static final String separator = "****************";
-
     //construcor
     public MainView(ArticleRepository articleRepository, CategoryRepository categoryRepository) {
         //create views todo to be removed
