@@ -2,6 +2,8 @@ package fr.fms.SpringShopJpa.dao;
 
 import fr.fms.SpringShopJpa.entities.Article;
 import fr.fms.SpringShopJpa.entities.Category;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 import org.springframework.data.jpa.repository.JpaRepository;
 
 import org.springframework.data.jpa.repository.Modifying;
@@ -16,6 +18,9 @@ import java.util.List;
 
     // Liste les catégories par Marque décroissant
     List<Category> findAllByOrderByBrandDesc();
+
+    Page<Article> findAll(Pageable pageable);
+
 
     @Modifying
     @Transactional
