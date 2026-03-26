@@ -103,6 +103,12 @@ public class SafeInputReader {
         SC.nextLine();
     }
 
+    public static void cleanScreen(){
+        for (int i = 0; i < 50; i++) {
+            System.out.println();
+        }
+    }
+
     /** Optional: closes the Scanner (only at end of program) */
     public static void close() {
         SC.close();
