@@ -4,6 +4,9 @@ import java.util.Arrays;
 import java.util.List;
 
 public class Helper{
+    //text bars
+    public static final String bar = "---------------------------------------";
+    public static final String separator = "****************";
 
     public static final long MIN_ID = 1;
     public static void printLines(String... args){
