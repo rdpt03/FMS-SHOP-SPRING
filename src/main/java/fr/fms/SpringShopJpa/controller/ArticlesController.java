@@ -29,6 +29,9 @@ public class ArticlesController {
         for(Article article : articleList){
             System.out.println(article);
         }
+
+        //wait
+        SafeInputReader.waitForEnter("Press Enter to continue...");
     }
 
 
@@ -45,6 +48,9 @@ public class ArticlesController {
         } else {
             System.out.println("Not found");
         }
+
+        //wait
+        SafeInputReader.waitForEnter("Press Enter to continue...");
     }
 
 
@@ -92,6 +98,9 @@ public class ArticlesController {
         articleRepository.save(a);
 
         System.out.println("Created!" + a);
+
+        //wait
+        SafeInputReader.waitForEnter("Press Enter to continue...");
     }
 
 
@@ -149,6 +158,9 @@ public class ArticlesController {
         // ---- Apply modifications ----
         articleRepository.updateArticleById(article.getId(), ftrBrand, ftrModel, ftrPrice);
         System.out.println("Article updated successfully: " + getArticle(article.getId()));
+
+        //wait
+        SafeInputReader.waitForEnter("Press Enter to continue...");
     }
 
 
@@ -188,6 +200,9 @@ public class ArticlesController {
         } else {
             System.out.println("Suppression annulée.");
         }
+
+        //wait
+        SafeInputReader.waitForEnter("Press Enter to continue...");
     }
 
 
