@@ -12,6 +12,8 @@ public class Helper{
         }
     }
 
+    
+    //get yes available options
     public static List<String> getYesOptions(){
         return Arrays.asList("y", "yes", "sim", "oui");
     }
