@@ -11,10 +11,11 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class MainView {
-    private ArticleRepository articleRepository;
-    private CategoryRepository categoryRepository;
-    private ArticlesController articlesController;
-    private CategoriesController categoriesView;
+    private ArticlesController articlesController; //todo : remove
+    private CategoriesController categoriesView;  //todo remove
+
+    private ArticlesView articlesView;
+    private TabView tabView;
 
     private static final String bar = "---------------------------------------";
     private static final String separator = "****************";
