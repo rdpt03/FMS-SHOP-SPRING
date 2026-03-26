@@ -35,8 +35,6 @@ public class CategoriesController {
     }
 
 
-
-
     //function to create category
     public void createCategory(){
         // Ask brand (cannot be empty)
