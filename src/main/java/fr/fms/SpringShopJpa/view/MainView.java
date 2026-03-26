@@ -14,8 +14,8 @@ public class MainView {
     private ArticlesController articlesController; //todo : remove
     private CategoriesController categoriesView;  //todo remove
 
-    private ArticlesView articlesView;
-    private TabView tabView;
+    private final ArticlesView articlesView;
+    private final TabView tabView;
 
     private static final String bar = "---------------------------------------";
     private static final String separator = "****************";
