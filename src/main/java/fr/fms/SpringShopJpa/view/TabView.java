@@ -5,11 +5,9 @@ import fr.fms.SpringShopJpa.dao.ArticleRepository;
 import fr.fms.SpringShopJpa.dao.CategoryRepository;
 import fr.fms.SpringShopJpa.entities.Article;
 import fr.fms.SpringShopJpa.helper.SafeInputReader;
-import org.springframework.data.domain.Page;
 import org.springframework.stereotype.Component;
 
 import java.util.List;
-import java.util.Locale;
 
 
 @Component
