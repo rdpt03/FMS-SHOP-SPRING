@@ -1,0 +1,22 @@
+package fr.fms.SpringShopJpa.helper;
+
+import java.util.Arrays;
+import java.util.List;
+
+public class Helper{
+
+    public static final long MIN_ID = 1;
+    public static void printLines(String... args){
+        for(String arg : args){
+            System.out.println(arg);
+        }
+    }
+
+    public static List<String> getYesOptions(){
+        return Arrays.asList("y", "yes", "sim", "oui");
+    }
+
+    public static boolean checkYes(String y){
+        return getYesOptions().contains(y);
+    }
+}
