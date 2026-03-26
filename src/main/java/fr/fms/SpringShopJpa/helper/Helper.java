@@ -18,6 +18,8 @@ public class Helper{
         return Arrays.asList("y", "yes", "sim", "oui");
     }
 
+    
+    //check is the yes is yes
     public static boolean checkYes(String y){
         return getYesOptions().contains(y);
     }
