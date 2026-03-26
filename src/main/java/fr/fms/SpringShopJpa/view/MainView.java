@@ -29,6 +29,8 @@ public class MainView {
         this.articlesController = new ArticlesController(articleRepository, categoryRepository);
         this.categoriesView = new CategoriesController(categoryRepository);
     }
+
+
     public void showOptions(){
         //boolean to activate loop
         boolean running = true;
