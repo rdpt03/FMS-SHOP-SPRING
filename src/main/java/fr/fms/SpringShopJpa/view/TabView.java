@@ -4,6 +4,7 @@ import fr.fms.SpringShopJpa.controller.ArticlesController;
 import fr.fms.SpringShopJpa.dao.ArticleRepository;
 import fr.fms.SpringShopJpa.dao.CategoryRepository;
 import fr.fms.SpringShopJpa.entities.Article;
+import fr.fms.SpringShopJpa.helper.Helper;
 import fr.fms.SpringShopJpa.helper.SafeInputReader;
 import org.springframework.stereotype.Component;
 
@@ -52,8 +53,12 @@ public class TabView {
             System.out.println("PAGE  : select a page quantity [5 by default]");
 
             //--print article list--
+            System.out.println(Helper.bar);
+            System.out.println();
             List<Article> articleList = articlesController.getArticles(pageNb,quantityPerPage).getContent();
             ArticlesView.printArticlesTable(articleList);
+            System.out.println();
+            System.out.println(Helper.bar);
 
             //----print page counter----
             System.out.print("PREV [ ");
