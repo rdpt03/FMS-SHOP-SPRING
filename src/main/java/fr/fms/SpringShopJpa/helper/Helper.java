@@ -11,6 +11,9 @@ public class Helper{
 
     //min id possible
     public static final long MIN_ID = 1;
+
+
+    //print multiple strings
     public static void printLines(String... args){
         for(String arg : args){
             System.out.println(arg);
