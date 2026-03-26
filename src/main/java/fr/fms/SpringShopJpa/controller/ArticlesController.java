@@ -22,19 +22,11 @@ public class ArticlesController {
         this.categoryRepository = categoryRepo;
     }
 
+
     //function to show all articles
-    public void showArticles(){
-
+    public List<Article> getArticles(){
         //get article
-        List<Article> articleList = articleRepository.findAll();
-
-        //loop
-        for(Article article : articleList){
-            System.out.println(article);
-        }
-
-        //wait
-        SafeInputReader.waitForEnter("Press Enter to continue...");
+        return articleRepository.findAll();
     }
 
 
