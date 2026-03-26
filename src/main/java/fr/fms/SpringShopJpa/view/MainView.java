@@ -64,8 +64,8 @@ public class MainView {
             int choice = SafeInputReader.askInt("Enter your choice: ", 1 , 12);
 
             switch (choice){
-                case 1 -> articlesController.showArticles();
-                case 2 -> System.out.println("...in development...");
+                case 1 -> articlesView.printArticles();
+                case 2 -> tabView.showPageableArticles();
 
                 case 3 -> articlesController.createArticle();
                 case 4 -> articlesController.showOneArticle();
