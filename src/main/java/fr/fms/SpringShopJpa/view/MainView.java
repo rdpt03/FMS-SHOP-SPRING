@@ -21,11 +21,7 @@ public class MainView {
 
     //construcor
     public MainView(ArticleRepository articleRepository, CategoryRepository categoryRepository) {
-        //create repos
-        this.categoryRepository = categoryRepository;
-        this.articleRepository = articleRepository;
-
-        //create views
+        //create views todo to be removed
         this.articlesController = new ArticlesController(articleRepository, categoryRepository);
         this.categoriesView = new CategoriesController(categoryRepository);
 
