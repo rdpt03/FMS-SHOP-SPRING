@@ -39,4 +39,10 @@ public class Helper{
         if (text.length() <= maxWidth) return text;
         return text.substring(0, maxWidth - 3) + "...";
     }
+
+    public static void cleanScreen(){
+        for (int i = 0; i < 50; i++) {
+            System.out.println();
+        }
+    }
 }
