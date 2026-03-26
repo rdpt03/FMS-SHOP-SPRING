@@ -37,21 +37,12 @@ public class ArticlesController {
 
 
     // Function to show 1 article according to id
-    public void showOneArticle() {
+    public Article getOneArticle() {
         // Ask the user for a long id safely
         long id = SafeInputReader.askLong("Please insert the id: ");
 
         // Get the article
-        Article article = getArticle(id);
-
-        if (article != null) {
-            System.out.println(article);
-        } else {
-            System.out.println("Not found");
-        }
-
-        //wait
-        SafeInputReader.waitForEnter("Press Enter to continue...");
+        return getArticle(id);
     }
 
 
