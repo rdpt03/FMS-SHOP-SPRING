@@ -6,6 +6,9 @@ import fr.fms.SpringShopJpa.entities.Article;
 import fr.fms.SpringShopJpa.entities.Category;
 import fr.fms.SpringShopJpa.helper.Helper;
 import fr.fms.SpringShopJpa.helper.SafeInputReader;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
 
 import java.util.List;
 
