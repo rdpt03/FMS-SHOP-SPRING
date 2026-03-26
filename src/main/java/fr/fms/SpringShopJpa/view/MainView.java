@@ -28,6 +28,10 @@ public class MainView {
         //create views
         this.articlesController = new ArticlesController(articleRepository, categoryRepository);
         this.categoriesView = new CategoriesController(categoryRepository);
+
+        //create views
+        this.tabView = new TabView(articleRepository, categoryRepository);
+        this.articlesView = new ArticlesView(articleRepository, categoryRepository);
     }
 
 
