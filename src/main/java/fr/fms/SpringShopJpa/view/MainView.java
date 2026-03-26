@@ -11,8 +11,8 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class MainView {
-    private ArticlesController articlesController; //todo : remove
-    private CategoriesController categoriesView;  //todo remove
+    private final ArticlesController articlesController;
+    private final CategoriesController categoriesController;
 
     private final ArticlesView articlesView;
     private final TabView tabView;
@@ -21,7 +21,7 @@ public class MainView {
     public MainView(ArticleRepository articleRepository, CategoryRepository categoryRepository) {
         //create views todo to be removed
         this.articlesController = new ArticlesController(articleRepository, categoryRepository);
-        this.categoriesView = new CategoriesController(categoryRepository);
+        this.categoriesController = new CategoriesController(categoryRepository);
 
         //create views
         this.tabView = new TabView(articleRepository, categoryRepository);
@@ -70,11 +70,11 @@ public class MainView {
                 case 5 -> articlesController.deleteArticle();
                 case 6 -> articlesController.updateArticleData();
 
-                case 7 -> categoriesView.createCategory();
-                case 8 -> categoriesView.showOneCategory();
-                case 9 -> categoriesView.deleteCategory();
-                case 10 -> categoriesView.updateCategoryData();
-                case 11 -> categoriesView.getAllArticlesFromCategory();
+                case 7 -> categoriesController.createCategory();
+                case 8 -> categoriesController.showOneCategory();
+                case 9 -> categoriesController.deleteCategory();
+                case 10 -> categoriesController.updateCategoryData();
+                case 11 -> categoriesController.getAllArticlesFromCategory();
                 case 12 -> running = false;
                 default -> System.out.println("Not valid input");
             }
