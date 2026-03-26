@@ -59,7 +59,7 @@ public class MainView {
 
             //get input
             int choice = SafeInputReader.askInt("Enter your choice: ", 1 , 12);
-            SafeInputReader.cleanScreen();
+            Helper.cleanScreen();
 
             switch (choice){
                 case 1 -> articlesView.printArticles();
