@@ -35,6 +35,12 @@ public class ArticlesController {
     }
 
 
+    public Page<Article> getArticles(int page, int size) {
+        Pageable pageable = PageRequest.of(page-1, size);
+        return articleRepository.findAll(pageable);
+    }
+
+
     // Function to show 1 article according to id
     public void showOneArticle() {
         // Ask the user for a long id safely
