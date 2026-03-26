@@ -34,6 +34,14 @@ public class ArticlesView {
 
 
 
+    //function to print article table
+    public static void printArticlesTable(Article article){
+        List<Article> list = new ArrayList<Article>();
+        list.add(article);
+        printArticlesTable(list);
+    }
+
+
     /**
      * Affiche une liste d'Article sous forme de tableau dans la console.
      * Les textes trop longs sont tronqués avec "..." pour ne pas casser le tableau.
