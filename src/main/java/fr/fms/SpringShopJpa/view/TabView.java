@@ -89,6 +89,7 @@ public class TabView {
                 default -> System.out.println("Command not found");
             }
         }
-
+        //exit the loop so clean the screen hehe
+        Helper.cleanScreen();
     }
 }
