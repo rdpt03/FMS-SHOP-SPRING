@@ -7,6 +7,7 @@ import fr.fms.SpringShopJpa.entities.Category;
 import fr.fms.SpringShopJpa.entities.Category;
 import fr.fms.SpringShopJpa.helper.Helper;
 import fr.fms.SpringShopJpa.helper.SafeInputReader;
+import fr.fms.SpringShopJpa.view.ArticlesView;
 
 import java.util.List;
 
@@ -145,7 +146,10 @@ public class CategoriesController {
         List<Article> listArticles = categoryRepository.findById(categId).get().getArticles();
 
         //print it
-        System.out.println(listArticles);
+        //clean screen
+        Helper.cleanScreen();
+        // Display current article info
+        ArticlesView.printArticlesTable(listArticles);
 
         //wait
         SafeInputReader.waitForEnter("Press Enter to continue...");
