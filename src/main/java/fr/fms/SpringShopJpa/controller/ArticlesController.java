@@ -6,6 +6,7 @@ import fr.fms.SpringShopJpa.entities.Article;
 import fr.fms.SpringShopJpa.entities.Category;
 import fr.fms.SpringShopJpa.helper.Helper;
 import fr.fms.SpringShopJpa.helper.SafeInputReader;
+import fr.fms.SpringShopJpa.view.ArticlesView;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
 import org.springframework.data.domain.Pageable;
@@ -89,7 +90,9 @@ public class ArticlesController {
         a.setCategory(ftrCategory);
         articleRepository.save(a);
 
-        System.out.println("Created!" + a);
+        //print article
+        System.out.println("Created!");
+        ArticlesView.printArticlesTable(a);
 
         //wait
         SafeInputReader.waitForEnter("Press Enter to continue...");
@@ -108,8 +111,11 @@ public class ArticlesController {
             return;
         }
 
+        //clean screen
+        Helper.cleanScreen();
         // Display current article info
-        System.out.println("Current article: " + article);
+        System.out.println("Current article: ");
+        ArticlesView.printArticlesTable(article);
 
         // Confirm if this is the correct article
         String confirm = SafeInputReader.askString("Is this the correct article? (y/n): ").toLowerCase();
@@ -148,8 +154,14 @@ public class ArticlesController {
         }
 
         // ---- Apply modifications ----
+        //clean screen
+        Helper.cleanScreen();
+
         articleRepository.updateArticleById(article.getId(), ftrBrand, ftrModel, ftrPrice);
-        System.out.println("Article updated successfully: " + getArticle(article.getId()));
+
+        System.out.println("Article updated successfully: ");
+        // Display current article info
+        ArticlesView.printArticlesTable(getArticle(article.getId()));
 
         //wait
         SafeInputReader.waitForEnter("Press Enter to continue...");
