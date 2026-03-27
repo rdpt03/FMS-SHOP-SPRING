@@ -79,7 +79,13 @@ public class TabView {
                 case "exit" -> paging = false;
                 case "prev" ->pageNb--;
                 case "next" ->pageNb++;
-                case "page" -> pageNb = SafeInputReader.askInt("Please insert the page quantity [from 1 to "+totalArticles+"] : ", 1, totalArticles);
+                case "page" -> {
+                    quantityPerPage = SafeInputReader.askInt("Please insert the page quantity [from 1 to "+totalArticles+"] : ", 1, Integer.MAX_VALUE);
+                    //if the user sets a too big quantity, it will be limited to the number of articles
+                    if(quantityPerPage > totalArticles){
+                        quantityPerPage = totalArticles;
+                    }
+                }
                 default -> System.out.println("Command not found");
             }
         }
